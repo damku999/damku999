@@ -58,8 +58,36 @@ All seven are on [Packagist](https://packagist.org/users/damku999/packages/). Fo
 
 **Stack:** Laravel · PHP · React · Vue · Node.js · TypeScript · React Native · MySQL · WordPress
 
+## 🧭 Leading projects
+
+I plan and run the work as well as write the code. I have been building software professionally since 2014 and leading WebMonks since 2015.
+
+- **Industries we have delivered for:** healthcare, travel, logistics, insurance, manufacturing, e-commerce and education
+- **How it starts:** you send an enquiry, we reply within 24 hours, then we set up a 30-minute discovery call
+- **Leadership training:** Building High-Performance Teams, Leading Strategically, Leading with Vision
+
+## 🎓 Certifications and education
+
+| Area | Course or certificate | Year |
+| :--- | :--- | :--- |
+| **Laravel** | Senior Laravel Developer, Certification for Laravel Program | 2025 |
+| **Project management** | Practical GitHub Project Management and Collaboration, LinkedIn Learning | 2025 |
+| **Architecture** | Learning SOLID Programming Principles, LinkedIn Learning | 2025 |
+| **Architecture** | Advanced Design Patterns: Design Principles, LinkedIn Learning | 2025 |
+| **CI/CD** | Practical GitHub Actions, LinkedIn Learning | 2025 |
+| **AI** | Prompt Engineering: How to Talk to the AIs, LinkedIn Learning | 2025 |
+| **Degree** | B.Tech in Information Technology, RK University | 2015 |
+
+[See all certifications on LinkedIn →](https://www.linkedin.com/in/darshan-baraiya/details/certifications/)
+
 ## 💬 Have a project in mind?
 
 Tell me what is slow, manual or broken in your business today. That is enough to start.
 
 **[Email info@webmonks.in](mailto:info@webmonks.in?subject=Project%20enquiry%20from%20GitHub)** · **[WhatsApp](https://wa.me/message/GTSJLVNM5KTUO1)** · **[Contact form](https://webmonks.in/contact)** · **[LinkedIn](https://www.linkedin.com/in/darshan-baraiya/)**
+
+## 🌐 Follow along
+
+**Darshan:** [LinkedIn](https://www.linkedin.com/in/darshan-baraiya/) · [X](https://x.com/darshanbariya9) · [Packagist](https://packagist.org/users/damku999/packages/)
+
+**WebMonks Technologies:** [Website](https://webmonks.in) · [LinkedIn](https://www.linkedin.com/company/webmonks-technologies) · [X](https://x.com/webmonkstech) · [Instagram](https://instagram.com/webmonkstechnologies) · [Facebook](https://facebook.com/webmonkstechnologies) · [YouTube](https://youtube.com/@webmonkstechnologies)
