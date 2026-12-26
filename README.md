@@ -22,7 +22,7 @@ I solve those problems as packages and put the code here. You can read it, run i
 
 | The problem | The package | Installs |
 | :--- | :--- | :--- |
-| **Production breaks and nobody knows.** Email alerts with full context, rate limited so one bug does not flood your inbox. | [exception-notifier](https://github.com/damku999/exception-notifier) | ![Installs](https://img.shields.io/packagist/dt/adaptit-darshan/exception-notifier?label=&color=2EA44F) |
+| **Production breaks and nobody knows.** Email alerts when an exception is thrown, with crawler noise and the exception types you choose filtered out. | [exception-notifier](https://github.com/damku999/exception-notifier) | ![Installs](https://img.shields.io/packagist/dt/adaptit-darshan/exception-notifier?label=&color=2EA44F) |
 | **A password is not enough.** Two-factor login by email, SMS, WhatsApp, authenticator app or passkey-style WebAuthn. | [laravel-2fa](https://github.com/webmonks-technologies/laravel-2fa) | ![Installs](https://img.shields.io/packagist/dt/webmonks/laravel-2fa?label=&color=2EA44F) |
 | **The website and the ERP do not talk.** An Odoo API client for Laravel 5.1 to 9. | [laravelodoo](https://github.com/damku999/laravelodoo) | ![Installs](https://img.shields.io/packagist/dt/adapt-it/laravelodoo?label=&color=2EA44F) |
 | **Every API module starts from zero.** One command generates the controller, service, repository, requests and tests. | [laravel-api-modules](https://github.com/damku999/laravel-api-modules) | ![Installs](https://img.shields.io/packagist/dt/webmonks/laravel-api-modules?label=&color=2EA44F) |
