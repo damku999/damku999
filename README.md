@@ -12,6 +12,12 @@ Client projects differ, but the hard parts repeat. Production breaks and nobody 
 
 I solve those problems as packages and put the code here. You can read it, run it and judge my work before you ever send me a message.
 
+- 🔭 I'm currently working on **Accounting Monks**, **TransportMonks**, **Midas Portal** and **Arthly**, our own SaaS products
+- 👯 I'm looking to collaborate on **open source Laravel packages** and **white-label projects** for agencies
+- 💬 Ask me about **Laravel, ERP and CRM builds, Odoo, WhatsApp integrations and two-factor login**
+- 📫 How to reach me: **[info@webmonks.in](mailto:info@webmonks.in?subject=Project%20enquiry%20from%20GitHub)** or **[WhatsApp](https://wa.me/message/GTSJLVNM5KTUO1)**
+- ⚡ Fun fact: I also co-run a specialty coffee kitchen, Brew & Baker's. You can't refactor bad beans ☕
+
 ## 📦 Open source
 
 | The problem | The package | Installs |
@@ -57,5 +63,3 @@ All seven are on [Packagist](https://packagist.org/users/damku999/packages/). Fo
 Tell me what is slow, manual or broken in your business today. That is enough to start.
 
 **[Email info@webmonks.in](mailto:info@webmonks.in?subject=Project%20enquiry%20from%20GitHub)** · **[WhatsApp](https://wa.me/message/GTSJLVNM5KTUO1)** · **[Contact form](https://webmonks.in/contact)** · **[LinkedIn](https://www.linkedin.com/in/darshan-baraiya/)**
-
-<sub>Away from the keyboard I co-run Brew & Baker's, a specialty coffee kitchen in Ahmedabad. You can't refactor bad beans. ☕</sub>
