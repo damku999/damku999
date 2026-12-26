@@ -1,16 +1,61 @@
-### Hi there 👋
+# Hi, I'm Darshan 👋
 
-<!--
-**damku999/damku999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### I publish open source Laravel packages, and I build the business software that needs them.
 
-Here are some ideas to get you started:
+[![Packagist](https://img.shields.io/badge/Packagist-7_packages-F28D1A?style=for-the-badge&logo=packagist&logoColor=white)](https://packagist.org/users/damku999/packages/)
+[![Website](https://img.shields.io/badge/WebMonks-webmonks.in-0A66C2?style=for-the-badge)](https://webmonks.in)
+[![Email](https://img.shields.io/badge/Start_a_project-info@webmonks.in-2EA44F?style=for-the-badge)](mailto:info@webmonks.in?subject=Project%20enquiry%20from%20GitHub)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have been writing PHP professionally since 2014, and I founded **WebMonks Technologies** in Ahmedabad, India in 2015.
+
+Client projects differ, but the hard parts repeat. Production breaks and nobody hears about it. Logins need a second factor. Every new API module starts with the same boilerplate. An ERP has to talk to the website.
+
+I solve those problems as packages and put the code here. You can read it, run it and judge my work before you ever send me a message.
+
+## 📦 Open source
+
+| The problem | The package | Installs |
+| :--- | :--- | :--- |
+| **Production breaks and nobody knows.** Email alerts with full context, rate limited so one bug does not flood your inbox. | [exception-notifier](https://github.com/damku999/exception-notifier) | ![Installs](https://img.shields.io/packagist/dt/adaptit-darshan/exception-notifier?label=&color=2EA44F) |
+| **A password is not enough.** Two-factor login by email, SMS, WhatsApp, authenticator app or passkey-style WebAuthn. | [laravel-2fa](https://github.com/webmonks-technologies/laravel-2fa) | ![Installs](https://img.shields.io/packagist/dt/webmonks/laravel-2fa?label=&color=2EA44F) |
+| **The website and the ERP do not talk.** An Odoo API client for Laravel 5.1 to 9. | [laravelodoo](https://github.com/damku999/laravelodoo) | ![Installs](https://img.shields.io/packagist/dt/adapt-it/laravelodoo?label=&color=2EA44F) |
+| **Every API module starts from zero.** One command generates the controller, service, repository, requests and tests. | [laravel-api-modules](https://github.com/damku999/laravel-api-modules) | ![Installs](https://img.shields.io/packagist/dt/webmonks/laravel-api-modules?label=&color=2EA44F) |
+
+```bash
+composer require adaptit-darshan/exception-notifier
+composer require webmonks/laravel-2fa
+```
+
+All seven are on [Packagist](https://packagist.org/users/damku999/packages/). Found a bug or missing a feature? Open an issue or a pull request on the repo.
+
+## 🚀 Products we built and run
+
+- **[Accounting Monks](https://webmonks.in/portfolio/accounting-monks-gst-invoicing-accounting-software)**: GST invoicing and double-entry accounting for Indian businesses with more than one company
+- **[TransportMonks](https://webmonks.in/portfolio/transportmonks-logistics-management-platform)**: fleet, GPS tracking, dispatch and invoicing for transport companies
+- **[Midas Portal](https://webmonks.in/portfolio/midas-portal-insurance-agency-saas)**: CRM, policy and claims management for insurance agencies
+- **[Arthly](https://webmonks.in/portfolio/arthly-personal-family-expense-tracker-app)**: household budgets and expenses on web, Android and iOS
+
+## 🤝 Client work
+
+- **[InVitro Speciality Lab](https://webmonks.in/portfolio/invitro-speciality-lab-diagnostic-lab-portal)**: online test booking and report downloads for a diagnostic lab
+- **[Lanka Tour Experience](https://webmonks.in/portfolio/lanka-tour-experience-sri-lanka-tours)**: itinerary builder, deposits and multi-currency pricing for a Sri Lankan tour operator
+- **[Rajasthan Road Carrier](https://webmonks.in/portfolio/rajasthan-road-carrier-lr-tracking-website)**: consignment tracking for a transport company
+
+[See the full portfolio →](https://webmonks.in/portfolio)
+
+## 🛠️ What I can build for you
+
+- **Business software**: ERP, CRM, billing and internal tools that replace spreadsheets
+- **SaaS products**: from first version to paying customers, web and mobile
+- **Integrations**: Odoo, WhatsApp, payment gateways and third-party APIs
+- **White-label development**: an extra Laravel team for agencies and IT companies, under your brand
+
+**Stack:** Laravel · PHP · React · Vue · Node.js · TypeScript · React Native · MySQL · WordPress
+
+## 💬 Have a project in mind?
+
+Tell me what is slow, manual or broken in your business today. That is enough to start.
+
+**[Email info@webmonks.in](mailto:info@webmonks.in?subject=Project%20enquiry%20from%20GitHub)** · **[WhatsApp](https://wa.me/message/GTSJLVNM5KTUO1)** · **[Contact form](https://webmonks.in/contact)** · **[LinkedIn](https://www.linkedin.com/in/darshan-baraiya/)**
+
+<sub>Away from the keyboard I co-run Brew & Baker's, a specialty coffee kitchen in Ahmedabad. You can't refactor bad beans. ☕</sub>
