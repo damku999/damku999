@@ -2,7 +2,7 @@
 
 ### I publish open source Laravel packages, and I build the business software that needs them.
 
-[![Packagist](https://img.shields.io/badge/Packagist-7_packages-F28D1A?style=for-the-badge&logo=packagist&logoColor=white)](https://packagist.org/users/damku999/packages/)
+[![Packagist](https://img.shields.io/badge/Packagist-11_packages-F28D1A?style=for-the-badge&logo=packagist&logoColor=white)](https://packagist.org/users/damku999/packages/)
 [![Website](https://img.shields.io/badge/WebMonks-webmonks.in-0A66C2?style=for-the-badge)](https://webmonks.in)
 [![Email](https://img.shields.io/badge/Start_a_project-info@webmonks.in-2EA44F?style=for-the-badge)](mailto:info@webmonks.in?subject=Project%20enquiry%20from%20GitHub)
 
@@ -24,15 +24,23 @@ I solve those problems as packages and put the code here. You can read it, run i
 | :--- | :--- | :--- |
 | **Production breaks and nobody knows.** Email alerts when an exception is thrown, with crawler noise and the exception types you choose filtered out. | [exception-notifier](https://github.com/damku999/exception-notifier) | ![Installs](https://img.shields.io/packagist/dt/adaptit-darshan/exception-notifier?label=&color=2EA44F) |
 | **A password is not enough.** Two-factor login by email, SMS, WhatsApp, authenticator app or passkey-style WebAuthn. | [laravel-2fa](https://github.com/webmonks-technologies/laravel-2fa) | ![Installs](https://img.shields.io/packagist/dt/webmonks/laravel-2fa?label=&color=2EA44F) |
-| **The website and the ERP do not talk.** An Odoo API client for Laravel 5.1 to 9. | [laravelodoo](https://github.com/damku999/laravelodoo) | ![Installs](https://img.shields.io/packagist/dt/adapt-it/laravelodoo?label=&color=2EA44F) |
+| **The website and the ERP do not talk.** An Odoo API client for Laravel. | [laravelodoo](https://github.com/damku999/laravelodoo) | ![Installs](https://img.shields.io/packagist/dt/adapt-it/laravelodoo?label=&color=2EA44F) |
 | **Every API module starts from zero.** One command generates the controller, service, repository, requests and tests. | [laravel-api-modules](https://github.com/damku999/laravel-api-modules) | ![Installs](https://img.shields.io/packagist/dt/webmonks/laravel-api-modules?label=&color=2EA44F) |
+| **Nobody knows who changed the record.** An activity log for your models, with old and new values. | [laravel-activitylog](https://github.com/webmonks-technologies/laravel-activitylog) | ![Installs](https://img.shields.io/packagist/dt/webmonks/laravel-activitylog?label=&color=2EA44F) |
+| **API logs leak customer data.** Logs incoming and outgoing calls with encrypted bodies and common secrets hidden. | [laravel-encrypted-api-logs](https://github.com/webmonks-technologies/laravel-encrypted-api-logs) | ![Installs](https://img.shields.io/packagist/dt/webmonks/laravel-encrypted-api-logs?label=&color=2EA44F) |
+| **Two invoices get the same number.** Sequential numbers for invoices, quotations and vouchers that stay unique when people save together. | [laravel-document-numbers](https://github.com/webmonks-technologies/laravel-document-numbers) | ![Installs](https://img.shields.io/packagist/dt/webmonks/laravel-document-numbers?label=&color=2EA44F) |
+| **Every Indian billing app rewrites the same helpers.** GSTIN validation, GST split, amount in words, rupee format and financial years. | [india-toolkit](https://github.com/webmonks-technologies/india-toolkit) | ![Installs](https://img.shields.io/packagist/dt/webmonks/india-toolkit?label=&color=2EA44F) |
 
 ```bash
 composer require adaptit-darshan/exception-notifier
 composer require webmonks/laravel-2fa
+composer require webmonks/laravel-activitylog
+composer require webmonks/laravel-encrypted-api-logs
+composer require webmonks/laravel-document-numbers
+composer require webmonks/india-toolkit
 ```
 
-All seven are on [Packagist](https://packagist.org/users/damku999/packages/). Found a bug or missing a feature? Open an issue or a pull request on the repo.
+All 11 are on [Packagist](https://packagist.org/users/damku999/packages/). Found a bug or missing a feature? Open an issue or a pull request on the repo.
 
 ## 🚀 Products we built and run
 
