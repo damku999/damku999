@@ -18,6 +18,12 @@ Client projects differ, but the hard parts repeat. I solve those parts once, as 
 
 Versions, downloads and stars below are read live from Packagist, crates.io and GitHub.
 
+### Skills for AI coding tools
+
+| Skill | Works with | Version | Downloads | Stars |
+| :--- | :---: | :---: | :---: | :---: |
+| **[security-gate](https://github.com/webmonks-technologies/security-gate)**<br>Checks any project for security problems, fixes them, and stops secrets before they are committed. | Claude Code, Antigravity, Codex, Cursor, Copilot, ChatGPT | [![security-gate latest version](https://img.shields.io/github/v/release/webmonks-technologies/security-gate?label=&color=7C3AED)](https://github.com/webmonks-technologies/security-gate/releases) | [![security-gate total downloads](https://img.shields.io/github/downloads/webmonks-technologies/security-gate/total?label=&color=2EA44F)](https://github.com/webmonks-technologies/security-gate/releases) | [![security-gate GitHub stars](https://img.shields.io/github/stars/webmonks-technologies/security-gate?style=flat&label=&color=0A66C2)](https://github.com/webmonks-technologies/security-gate) |
+
 ### Monitoring, logs and audit
 
 | Package | Laravel | Version | Downloads | Stars |
